@@ -1,5 +1,3 @@
-<!-- RASCUNHO do README do perfil (repositório Mateus-Rios-plataform/Mateus-Rios-plataform). Não publicado. -->
-
 # Mateus Rios
 
 **Desenvolvedor e arquiteto de software com IA aplicada.**
