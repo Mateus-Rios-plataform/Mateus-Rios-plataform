@@ -23,6 +23,7 @@ Eu planejo, construo, testo e audito software junto com agentes de IA, e treino 
 | [**portfolio-sites**](https://github.com/Mateus-Rios-plataform/portfolio-sites) · [ver no ar](https://mateus-rios-plataform.github.io/portfolio-sites/) | Sites publicados para clientes: City Closets (Nova York) e Casamia Bistrô (Goiânia). |
 | [**netwise-showcase**](https://github.com/Mateus-Rios-plataform/netwise-showcase) | Vitrine do NetWise: app Android de revisão espaçada em áudio sobre redes e tecnologia, com pipeline de IA para gerar os cards. Código privado. |
 | [**hiper-cozinha-showcase**](https://github.com/Mateus-Rios-plataform/hiper-cozinha-showcase) | Vitrine da Hiper Cozinha: gestão de cozinha e inscrições para eventos de clubes e igrejas (Go, PostgreSQL, Docker). Código privado. |
+| [**lab-troubleshooting**](https://github.com/Mateus-Rios-plataform/lab-troubleshooting) | Laboratório de diagnóstico de infraestrutura: 2 incidentes simulados (AWS/Terraform e Docker) em formato de post-mortem. |
 
 O código dos produtos comerciais (Ingressa, NetWise e Hiper Cozinha) é privado; os repositórios de vitrine explicam o que cada um faz e como foi construído.
 
