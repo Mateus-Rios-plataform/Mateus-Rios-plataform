@@ -21,8 +21,10 @@ Eu planejo, construo, testo e audito software junto com agentes de IA, e treino 
 | [**automacao-freepbx-monitoramento**](https://github.com/Mateus-Rios-plataform/automacao-freepbx-monitoramento) | Monitoramento de centrais telefônicas com n8n e alertas no WhatsApp. Só lê e avisa. CI, licença MIT e README em português e inglês. |
 | [**ingressa-platform**](https://github.com/Mateus-Rios-plataform/ingressa-platform) | Infraestrutura de um SaaS multi-tenant de inscrições em eventos (Go, PostgreSQL, Docker). Código da aplicação privado. |
 | [**portfolio-sites**](https://github.com/Mateus-Rios-plataform/portfolio-sites) · [ver no ar](https://mateus-rios-plataform.github.io/portfolio-sites/) | Sites publicados para clientes: City Closets (Nova York) e Casamia Bistrô (Goiânia). |
+| [**netwise-showcase**](https://github.com/Mateus-Rios-plataform/netwise-showcase) | Vitrine do NetWise: app Android de revisão espaçada em áudio sobre redes e tecnologia, com pipeline de IA para gerar os cards. Código privado. |
+| [**hiper-cozinha-showcase**](https://github.com/Mateus-Rios-plataform/hiper-cozinha-showcase) | Vitrine da Hiper Cozinha: gestão de cozinha e inscrições para eventos de clubes e igrejas (Go, PostgreSQL, Docker). Código privado. |
 
-Em breve: vitrines dos produtos NetWise (revisão espaçada em áudio sobre redes) e Mega Cozinha (inscrições para cozinhas de clubes, igrejas e grandes eventos). O código desses produtos é privado.
+O código dos produtos comerciais (Ingressa, NetWise e Hiper Cozinha) é privado; os repositórios de vitrine explicam o que cada um faz e como foi construído.
 
 ## Stack
 
@@ -47,7 +49,7 @@ I plan, build, test and audit software together with AI agents, and I train thos
 
 ## Featured projects
 
-See the table above. The code of the commercial products (Ingressa, NetWise, Mega Cozinha) is private; public showcases explain what each one does and how it was built.
+See the table above. The code of the commercial products (Ingressa, NetWise, Hiper Cozinha) is private; public showcases explain what each one does and how it was built.
 
 ## Stack
 
